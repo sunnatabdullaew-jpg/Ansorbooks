@@ -1,9 +1,7 @@
 import fs from "fs";
 import path from "path";
 
-const BOT_TOKEN =
-  process.env.TELEGRAM_BOT_TOKEN ||
-  "9193572761:AAFzxXK3jL8CoqJQnm4ktdKIDRiP0BMQrCY";
+const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN || "";
 
 const ENV_CHAT_IDS = (process.env.TELEGRAM_CHAT_ID || "")
   .split(",")
