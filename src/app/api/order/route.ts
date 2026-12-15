@@ -111,6 +111,10 @@ export async function POST(req: NextRequest) {
     };
   }
 
+  if (!telegram.sent) {
+    console.error("Buyurtma Telegramga yuborilmadi:", telegram);
+  }
+
   return NextResponse.json({
     ok: true,
     orderId,
